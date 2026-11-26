@@ -1,0 +1,1107 @@
+<!doctype html>
+<!--
+  HOW TO USE THIS PAGE
+  1. Scroll to the CONFIG block at the very bottom of this file and fill in your
+     booking link, WhatsApp number and/or email, plus price and availability.
+  2. Your photo is photo.webp, kept in the same folder as this file. To change it,
+     replace that file with another image of the same name. If it is missing, the
+     page shows your initials instead.
+  3. Open index.html in a browser to check it.
+  4. Host it free: put index.html and photo.webp in a GitHub repo, then
+     Settings > Pages > deploy from the main branch. Netlify Drop also works.
+  Nothing on this page is sent anywhere. There are no trackers, no web fonts and
+  nothing is loaded from other sites (only photo.webp from the same folder).
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shakil | Online Spanish, IT, Maths &amp; Science Tutor (GCSE, BTEC, Python)</title>
+<meta name="description" content="Friendly 1-to-1 online lessons in GCSE Spanish (Grade 9), Python, KS3 computing, BTEC IT, KS3 and GCSE Maths, Physics and Biology, and plain-English tech help. Free 20-minute trial.">
+<link rel="canonical" href="https://shakiltutor.github.io/">
+<meta property="og:url" content="https://shakiltutor.github.io/">
+<meta name="theme-color" content="#0A0F1F">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shakil | Online Spanish, IT, Maths &amp; Science Tutor">
+<meta property="og:description" content="1-to-1 online lessons in GCSE Spanish, Python, BTEC IT, KS3 and GCSE Maths, Physics and Biology, and everyday tech. Free 20-minute trial.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230A0F1F'/%3E%3Ccircle cx='50' cy='50' r='35' fill='none' stroke='%23F2C15A' stroke-width='3'/%3E%3Ctext x='50' y='67' font-size='50' text-anchor='middle' fill='%23F2C15A' font-family='Georgia,serif' font-style='italic'%3ES%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Shakil: Online Spanish & IT Tutor",
+  "description": "1-to-1 online tutoring in GCSE Spanish, Python, KS3 computing, BTEC IT, KS3 and GCSE Maths, Physics and Biology, and everyday tech help for adults.",
+  "areaServed": "GB",
+  "serviceType": ["Spanish tutoring", "Python tutoring", "BTEC IT tutoring", "Maths tutoring", "Physics tutoring", "Biology tutoring", "Tech help for adults"]
+}
+</script>
+<script>document.documentElement.classList.add("js");</script>
+<style>
+  :root {
+    --bg: #0A0F1F;
+    --band: #0D1429;
+    --raised: #121A33;
+    --line: rgba(255, 255, 255, .12);
+    --line-2: rgba(255, 255, 255, .18);
+    --glass: rgba(255, 255, 255, .045);
+    --text: #F3F5FA;
+    --text-2: #CDD4E4;
+    --muted: #A9B3CB;
+    --amber: #F2C15A;
+    --amber-2: #F5CF7A;
+    --amber-ink: #1B1405;
+    --indigo: #6D7CFF;
+    --peri: #AEB8FF;
+    --sky: #9BD3FF;
+    --mint: #9FE3C4;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: ui-monospace, SFMono-Regular, "Cascadia Code", Consolas, "Liberation Mono", monospace;
+    --radius: 24px;
+    --max: 1160px;
+    --ease: cubic-bezier(.2, .7, .2, 1);
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-padding-top: 88px; color-scheme: dark; -webkit-text-size-adjust: 100%; }
+  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+  body {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    background: var(--bg);
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  img, svg { max-width: 100%; }
+  a { color: var(--amber-2); text-underline-offset: 4px; }
+  strong { color: var(--text); font-weight: 650; }
+  :focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; border-radius: 10px; }
+  .container { width: min(100% - 2.5rem, var(--max)); margin-inline: auto; }
+  .sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+  .ico { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+
+  .skip { position: absolute; left: -999px; top: 0; background: var(--text); color: var(--bg); padding: .7rem 1.1rem; z-index: 100; border-radius: 999px; font-weight: 700; text-decoration: none; }
+  .skip:focus { left: 1rem; top: 1rem; }
+  .setup { background: #2A2208; border-bottom: 1px solid rgba(242, 193, 90, .45); color: #F7DFA6; padding: .75rem 1rem; text-align: center; font-size: 1rem; }
+  .setup code { color: #fff; }
+
+  /* ---------- Headings & shared type ---------- */
+  h1, h2, h3 { font-family: var(--serif); color: var(--text); text-wrap: balance; }
+  h1 em, h2 em { font-style: italic; }
+  h2 em { color: #C9D0FF; }
+  .kicker { display: inline-flex; align-items: center; gap: .7rem; font: 700 .875rem/1.2 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--peri); margin-bottom: 1rem; }
+  .kicker::before { content: ""; width: 1.75rem; height: 1px; background: var(--amber); }
+  .section-head { max-width: 42rem; margin-bottom: clamp(2rem, 4vw, 3rem); }
+  h2 { font-size: clamp(2rem, 4.3vw, 3rem); line-height: 1.1; letter-spacing: -.012em; margin: 0 0 .75rem; font-weight: 500; }
+  .section-head p { color: var(--text-2); margin: 0; font-size: 1.125rem; }
+
+  /* ---------- Buttons ---------- */
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 52px; padding: .8rem 1.6rem; border-radius: 999px; font: 650 1.0625rem/1.2 var(--sans); text-decoration: none; text-align: center; border: 1px solid transparent; cursor: pointer; transition: transform .25s var(--ease), box-shadow .25s var(--ease), background-color .25s, border-color .25s, color .25s; }
+  .btn-primary { background: #F4F2EC; color: var(--bg); box-shadow: 0 10px 30px -14px rgba(255, 255, 255, .45); }
+  .btn-primary:hover { background: #fff; transform: translateY(-2px); box-shadow: 0 16px 38px -14px rgba(174, 184, 255, .7); }
+  .btn-amber { background: var(--amber); color: var(--amber-ink); box-shadow: 0 10px 30px -14px rgba(242, 193, 90, .6); }
+  .btn-amber:hover { background: #F7CF73; transform: translateY(-2px); box-shadow: 0 16px 38px -14px rgba(242, 193, 90, .75); }
+  .btn-ghost { background: rgba(255, 255, 255, .03); color: var(--text); border-color: var(--line-2); }
+  .btn-ghost:hover { background: rgba(255, 255, 255, .08); border-color: rgba(255, 255, 255, .42); transform: translateY(-2px); }
+  .btn:active { transform: translateY(0); }
+  .btn-sm { min-height: 44px; padding: .55rem 1.15rem; font-size: .9375rem; }
+  .btn-arrow::after { content: "\2192"; content: "\2192" / ""; transition: transform .25s var(--ease); }
+  .btn-arrow:hover::after { transform: translateX(3px); }
+  .btn-ico { display: inline-grid; place-items: center; }
+  .btn-ico svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+  /* ---------- Header ---------- */
+  .site-header { position: sticky; top: 0; z-index: 40; background: rgba(10, 15, 31, .94); border-bottom: 1px solid var(--line); }
+  @supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+    .site-header { background: rgba(10, 15, 31, .72); -webkit-backdrop-filter: blur(16px) saturate(140%); backdrop-filter: blur(16px) saturate(140%); }
+  }
+  .nav { display: flex; align-items: center; justify-content: space-between; gap: .75rem; min-height: 68px; }
+  .brand { display: inline-flex; align-items: center; gap: .6rem; min-height: 44px; font: 500 1.4rem/1 var(--serif); color: var(--text); text-decoration: none; }
+  .brand-mark { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; border: 1px solid rgba(242, 193, 90, .6); color: var(--amber); font: italic 500 1.15rem/1 var(--serif); background: radial-gradient(circle at 30% 25%, rgba(242, 193, 90, .25), rgba(242, 193, 90, .03) 70%); }
+  .dnav { display: none; }
+  .nav-links { display: flex; list-style: none; margin: 0; padding: 0; gap: .2rem; }
+  .nav-links a { position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 0 .85rem; border-radius: 999px; color: var(--muted); text-decoration: none; font: 650 .875rem/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; transition: color .2s, background-color .2s; }
+  .nav-links a:hover { color: var(--text); background: rgba(255, 255, 255, .05); }
+  .nav-links a[aria-current] { color: var(--text); background: rgba(255, 255, 255, .07); }
+  .nav-links a[aria-current]::after { content: ""; position: absolute; left: .85rem; right: .85rem; bottom: 7px; height: 2px; border-radius: 2px; background: var(--amber); }
+  .nav-actions { display: flex; align-items: center; gap: .5rem; }
+  .menu-btn { display: none; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border-radius: 50%; border: 1px solid var(--line-2); background: rgba(255, 255, 255, .04); color: var(--text); cursor: pointer; flex: none; }
+  .menu-btn:hover { background: rgba(255, 255, 255, .09); }
+  .bars { position: relative; width: 18px; height: 12px; }
+  .bars i { position: absolute; left: 0; width: 100%; height: 2px; border-radius: 2px; background: currentColor; transition: transform .25s var(--ease), opacity .2s; }
+  .bars i:nth-child(1) { top: 0; } .bars i:nth-child(2) { top: 5px; } .bars i:nth-child(3) { top: 10px; }
+  .menu-btn[aria-expanded="true"] .bars i:nth-child(1) { transform: translateY(5px) rotate(45deg); }
+  .menu-btn[aria-expanded="true"] .bars i:nth-child(2) { opacity: 0; }
+  .menu-btn[aria-expanded="true"] .bars i:nth-child(3) { transform: translateY(-5px) rotate(-45deg); }
+  .js .menu-btn { display: inline-flex; }
+
+  /* mobile menu: without JS it is a scrollable pill row, with JS a full-width panel */
+  .mnav { border-top: 1px solid var(--line); }
+  .mnav ul { list-style: none; margin: 0 auto; padding: .55rem 1.25rem; display: flex; gap: .5rem; overflow-x: auto; }
+  .mnav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1rem; border: 1px solid var(--line-2); border-radius: 999px; color: var(--text); text-decoration: none; white-space: nowrap; font-weight: 600; }
+  .js .mnav { display: none; position: absolute; left: 0; right: 0; top: 100%; background: var(--bg); border-bottom: 1px solid var(--line-2); box-shadow: 0 30px 60px -20px rgba(0, 0, 0, .8); }
+  .js .mnav.open { display: block; }
+  .js .mnav ul { flex-direction: column; gap: 0; padding: .25rem 1.25rem 1.25rem; overflow: visible; }
+  .js .mnav a { display: flex; justify-content: space-between; min-height: 58px; padding: 0 .25rem; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; font: 500 1.3rem/1.2 var(--serif); }
+  .js .mnav a::after { content: "\2192"; content: "\2192" / ""; color: var(--muted); font-family: var(--sans); font-size: 1.1rem; }
+  .mnav a[aria-current] { color: var(--amber-2); }
+  @media (min-width: 960px) {
+    .dnav { display: block; }
+    .js .menu-btn, .mnav, .js .mnav.open { display: none; }
+  }
+  @media (max-width: 380px) {
+    .nav { gap: .4rem; }
+    .brand { font-size: 1.25rem; gap: .45rem; }
+    .nav-actions .btn-sm { padding-inline: .85rem; }
+  }
+
+  /* ---------- Hero ---------- */
+  .hero { position: relative; overflow: hidden; isolation: isolate; padding: clamp(2.75rem, 6vw, 5rem) 0 clamp(2rem, 4vw, 3rem); }
+  .aurora { position: absolute; inset: 0; z-index: -2; pointer-events: none; }
+  .aurora span { position: absolute; width: 70vmax; height: 70vmax; border-radius: 50%; }
+  .aurora .a1 { right: -30vmax; top: -38vmax; background: radial-gradient(closest-side, rgba(92, 108, 255, .34), rgba(92, 108, 255, 0)); }
+  .aurora .a2 { left: -38vmax; top: -10vmax; background: radial-gradient(closest-side, rgba(56, 140, 255, .16), rgba(56, 140, 255, 0)); }
+  .aurora .a3 { right: -10vmax; bottom: -48vmax; background: radial-gradient(closest-side, rgba(242, 193, 90, .07), rgba(242, 193, 90, 0)); }
+  .hero::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background-image: linear-gradient(rgba(255, 255, 255, .035) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .035) 1px, transparent 1px); background-size: 64px 64px; -webkit-mask-image: radial-gradient(ellipse 45% 55% at 78% 40%, #000 10%, transparent 70%); mask-image: radial-gradient(ellipse 45% 55% at 78% 40%, #000 10%, transparent 70%); }
+  .hero-grid { display: grid; gap: 2.75rem; align-items: center; }
+  .hero-grid > * { min-width: 0; }
+  @media (min-width: 960px) { .hero-grid { grid-template-columns: 1.08fr .92fr; gap: 3rem; } }
+  .eyebrow { display: inline-flex; align-items: center; gap: .65rem; padding: .45rem 1rem .45rem .8rem; border: 1px solid var(--line-2); border-radius: 999px; background: rgba(255, 255, 255, .04); font: 650 .875rem/1.2 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--text-2); }
+  .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 0 0 rgba(242, 193, 90, .5); }
+  h1 { font-size: clamp(2.5rem, 6vw, 4.35rem); line-height: 1.05; letter-spacing: -.018em; margin: 1.25rem 0 1.25rem; font-weight: 400; }
+  h1 em { color: var(--amber-2); padding-right: .04em; }
+  .lead { font-size: clamp(1.125rem, 2vw, 1.25rem); line-height: 1.6; color: var(--text-2); max-width: 34em; margin: 0; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: .85rem; margin: 2rem 0 1.6rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; list-style: none; padding: 0; margin: 0; }
+  .chips li { position: relative; padding-left: 1.5rem; font-size: .9375rem; font-weight: 600; color: var(--text-2); }
+  .chips li::before { content: ""; position: absolute; left: .1rem; top: .42em; width: .72rem; height: .38rem; border-left: 2px solid var(--amber); border-bottom: 2px solid var(--amber); transform: rotate(-45deg); }
+
+  /* hero visual: everything scales with the container width (cqw), px values are fallbacks */
+  .art { width: 100%; max-width: 540px; justify-self: center; container-type: inline-size; }
+  .stage { position: relative; width: 100%; aspect-ratio: 540 / 470; }
+  .art-glow { position: absolute; inset: 6% 4%; border-radius: 50%; background: radial-gradient(closest-side, rgba(99, 115, 255, .36), rgba(99, 115, 255, 0)); }
+  .orbit { position: absolute; left: 50%; top: 50%; width: 84%; aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; border: 1px dashed rgba(255, 255, 255, .1); }
+  .orbit i { position: absolute; top: 50%; left: -5px; width: 9px; height: 9px; margin-top: -4.5px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 14px 3px rgba(242, 193, 90, .55); }
+  .call { position: absolute; left: 6%; top: 12%; width: 85%; height: 70%; overflow: hidden; border-radius: 22px; border-radius: 4.2cqw; background: linear-gradient(160deg, rgba(255, 255, 255, .10), rgba(255, 255, 255, .02) 50%, rgba(255, 255, 255, .05)), rgba(17, 24, 50, .78); border: 1px solid rgba(255, 255, 255, .16); box-shadow: 0 40px 80px -30px rgba(0, 0, 0, .8), inset 0 1px 0 rgba(255, 255, 255, .12); }
+  @supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+    .call { background: linear-gradient(160deg, rgba(255, 255, 255, .10), rgba(255, 255, 255, .02) 50%, rgba(255, 255, 255, .05)), rgba(17, 24, 50, .55); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); }
+  }
+  .call-bar { position: absolute; left: 0; right: 0; top: 0; height: 40px; height: 8cqw; display: flex; align-items: center; gap: 6px; gap: 1.2cqw; padding: 0 3cqw; border-bottom: 1px solid rgba(255, 255, 255, .08); }
+  .call-bar > i { width: 8px; height: 8px; width: 1.6cqw; height: 1.6cqw; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .4); }
+  .call-bar > i:first-child { background: var(--amber); border-color: var(--amber); }
+  .call-title { margin: 0 auto; width: 22%; height: 6px; height: 1.2cqw; border-radius: 99px; background: rgba(255, 255, 255, .14); }
+  .call-live { display: flex; align-items: center; gap: .8cqw; height: 3.8cqw; padding: 0 1.4cqw; border-radius: 99px; border: 1px solid rgba(255, 255, 255, .16); }
+  .call-live i { width: 1.2cqw; height: 1.2cqw; min-width: 5px; min-height: 5px; border-radius: 50%; background: #F07A7A; }
+  .call-live b { width: 5cqw; height: .9cqw; border-radius: 9px; background: rgba(255, 255, 255, .25); }
+  .call-body { position: absolute; top: 40px; top: 10.4cqw; left: 2.8cqw; right: 2.8cqw; bottom: 12.4cqw; display: grid; grid-template-columns: 1.12fr 1fr; gap: 2.2cqw; }
+  .tile { position: relative; overflow: hidden; border-radius: 12px; border-radius: 2.8cqw; border: 1px solid rgba(255, 255, 255, .1); }
+  .tile .ph { position: absolute; inset: 0; }
+  .speaking { position: absolute; z-index: 5; left: 2cqw; bottom: 2cqw; display: flex; align-items: flex-end; gap: .6cqw; height: 4.6cqw; padding: 1.1cqw 1.5cqw; border-radius: 99px; background: rgba(10, 15, 31, .62); border: 1px solid rgba(255, 255, 255, .16); }
+  .speaking i { width: .7cqw; min-width: 2px; height: 50%; border-radius: 2px; background: var(--amber); }
+  .speaking i:nth-child(2) { height: 90%; } .speaking i:nth-child(3) { height: 65%; } .speaking i:nth-child(4) { height: 35%; }
+  .tile-code { display: flex; flex-direction: column; gap: 2.1cqw; padding: 3cqw 2.6cqw; background: rgba(6, 10, 24, .6); }
+  .ln { display: flex; gap: 1.3cqw; }
+  .ln.in { padding-left: 4cqw; }
+  .ln i { display: block; height: 1.5cqw; min-height: 4px; border-radius: 99px; }
+  .t-a { background: rgba(242, 193, 90, .85); } .t-s { background: rgba(155, 211, 255, .7); } .t-p { background: rgba(174, 184, 255, .6); } .t-m { background: rgba(159, 227, 196, .6); } .t-w { background: rgba(255, 255, 255, .22); }
+  .ln .cur { width: 1.1cqw; height: 3cqw; margin-top: -.75cqw; border-radius: 1px; background: var(--amber); }
+  .call-ctrl { position: absolute; left: 0; right: 0; bottom: 2.6cqw; display: flex; justify-content: center; gap: 2cqw; }
+  .call-ctrl span { display: grid; place-items: center; width: 7.4cqw; height: 7.4cqw; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .16); background: rgba(255, 255, 255, .06); }
+  .call-ctrl span.end { background: rgba(240, 122, 122, .85); border-color: transparent; }
+  .call-ctrl svg { width: 3.3cqw; height: 3.3cqw; fill: none; stroke: rgba(235, 240, 255, .9); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .say, .badge9 { position: absolute; z-index: 3; white-space: nowrap; font-size: .9375rem; font-size: clamp(.875rem, 3cqw, 1.0625rem); line-height: 1.2; color: var(--text); background: rgba(20, 28, 58, .82); border: 1px solid rgba(255, 255, 255, .2); box-shadow: 0 18px 40px -16px rgba(0, 0, 0, .8), inset 0 1px 0 rgba(255, 255, 255, .1); }
+  @supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+    .say, .badge9 { background: rgba(20, 28, 58, .6); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+  }
+  .say { padding: .6em 1em; border-radius: 1em; }
+  .say-1 { top: 4%; right: 0; font-family: var(--serif); font-style: italic; font-size: clamp(.95rem, 3.4cqw, 1.2rem); border-bottom-left-radius: .3em; }
+  .say-2 { top: 57%; right: 0; font-family: var(--mono); font-weight: 500; border-top-right-radius: .3em; }
+  .tk-f { color: var(--sky); } .tk-s { color: var(--amber-2); }
+  .badge9 { left: 0; bottom: 0; display: flex; align-items: center; gap: .6em; padding: .4em 1.1em .4em .4em; border-radius: 999px; font-weight: 650; }
+  .badge9 b { display: grid; place-items: center; width: 2.3em; height: 2.3em; border-radius: 50%; background: var(--amber); color: var(--amber-ink); font: 500 1.35em/1 var(--serif); box-shadow: 0 0 22px -4px rgba(242, 193, 90, .7); }
+
+  /* ---------- Photo treatment ----------
+     The photo is a cut-out with a transparent background. The img gets a soft grey
+     "studio" backdrop, everything is desaturated, then a periwinkle-to-indigo layer is
+     multiplied over it, a navy layer is screened on top (lifts the darkest tones to navy)
+     and a vignette fades the edges. If the file is missing, the initials behind show. */
+  .ph { position: relative; overflow: hidden; isolation: isolate; background: linear-gradient(175deg, #3A4290, #1C2350); }
+  .ph-img { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; background: radial-gradient(ellipse 75% 60% at 50% 30%, #9C9C9C 0%, #6A6A6A 55%, #444 100%); filter: grayscale(.85) contrast(1.06) brightness(1.06); }
+  .ph::before { content: ""; position: absolute; inset: 0; z-index: 2; background: linear-gradient(175deg, #BCC3F2 0%, #9AA3E6 45%, #5D67C2 100%); mix-blend-mode: multiply; }
+  .ph::after { content: ""; position: absolute; inset: 0; z-index: 3; background: #161C44; mix-blend-mode: screen; }
+  .ph-tone { position: absolute; inset: 0; z-index: 4; background: radial-gradient(ellipse 85% 75% at 50% 35%, rgba(10, 15, 31, 0) 55%, rgba(10, 15, 31, .5) 100%); }
+  .ph-initials { position: absolute; inset: 0; z-index: 0; display: grid; place-items: center; font: italic 500 3rem/1 var(--serif); color: #fff; }
+
+  /* ---------- Credentials row (quiet) ---------- */
+  .stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem 1.5rem; margin-top: clamp(2.5rem, 5vw, 3.5rem); padding-top: 1.6rem; border-top: 1px solid var(--line); }
+  @media (min-width: 820px) { .stats { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  .stat { display: flex; flex-direction: column; gap: .1rem; }
+  .stat b { font: 500 1.45rem/1.2 var(--serif); color: var(--text); }
+  .stat span { font-size: .9375rem; line-height: 1.4; color: var(--muted); }
+  .stat.s4 b { color: var(--amber-2); }
+
+  /* ---------- At a glance (bold) ---------- */
+  .glance { padding: 0 0 clamp(3.5rem, 7vw, 5.5rem); }
+  .glance-panel { padding: clamp(1.1rem, 3vw, 1.6rem); border-radius: 28px; border: 1px solid var(--line-2); background: linear-gradient(180deg, rgba(255, 255, 255, .065), rgba(255, 255, 255, .025)); box-shadow: 0 40px 80px -50px rgba(0, 0, 0, .9); }
+  .glance-h { display: flex; align-items: center; gap: .7rem; margin: .1rem 0 1rem .2rem; font: 700 .875rem/1.2 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--peri); }
+  .glance-h::before { content: ""; width: 1.75rem; height: 1px; background: var(--amber); }
+  .glance-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .75rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .g { display: flex; align-items: center; gap: .9rem; min-width: 0; padding: 1rem 1.1rem; border-radius: 20px; border: 1px solid var(--line); background: rgba(255, 255, 255, .04); }
+  .g:not(.g-hi) { grid-column: 1 / -1; }
+  .g-ico { flex: none; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 13px; color: var(--peri); background: rgba(174, 184, 255, .1); border: 1px solid rgba(174, 184, 255, .28); }
+  .g-txt { display: flex; flex-direction: column; min-width: 0; line-height: 1.3; }
+  .g-txt b { font-size: 1.0625rem; font-weight: 650; color: var(--text); }
+  .g-sub { font-size: 1rem; color: var(--text-2); }
+  .g-hi { flex-direction: column; align-items: flex-start; gap: .7rem; background: var(--amber); border-color: transparent; color: var(--amber-ink); box-shadow: 0 18px 40px -22px rgba(242, 193, 90, .65); }
+  .g-hi .g-ico { color: var(--amber-ink); background: rgba(27, 20, 5, .08); border-color: rgba(27, 20, 5, .22); }
+  .g-hi .g-txt b { font: 500 2.1rem/1 var(--serif); color: var(--amber-ink); }
+  .g-hi .g-sub { margin-top: .3rem; font-weight: 700; color: var(--amber-ink); }
+  @media (max-width: 479.98px) {
+    .g-hi { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: .9rem; }
+    .g-hi .g-txt b { font-size: 1.9rem; }
+  }
+  @media (min-width: 640px) {
+    .g:not(.g-hi) { grid-column: auto; }
+    .g:last-child { grid-column: 1 / -1; }
+  }
+  @media (min-width: 1040px) {
+    .glance-list { grid-template-columns: .9fr .9fr 1.1fr 1.1fr 1.2fr; }
+    .g:last-child { grid-column: auto; }
+    .g:not(.g-hi) { flex-direction: column; align-items: flex-start; gap: .7rem; }
+  }
+
+  /* ---------- Sections ---------- */
+  section { position: relative; padding: clamp(4rem, 8vw, 6.5rem) 0; }
+  .band { background: linear-gradient(180deg, #0C1226, var(--band)); border-block: 1px solid rgba(255, 255, 255, .07); }
+
+  /* ---------- Who it's for ---------- */
+  .who { padding-top: clamp(1rem, 3vw, 2rem); }
+  .aud { display: grid; gap: 1.25rem; }
+  @media (min-width: 720px) { .aud { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .aud-card { display: flex; flex-direction: column; padding: clamp(1.5rem, 3vw, 2rem); border-radius: var(--radius); border: 1px solid var(--line); background: linear-gradient(180deg, rgba(255, 255, 255, .055), rgba(255, 255, 255, .02)); }
+  .aud-top { display: flex; align-items: center; gap: 1rem; }
+  .aud-ico { flex: none; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 16px; border: 1px solid var(--c-line); background: radial-gradient(circle at 30% 20%, var(--c-glow), rgba(255, 255, 255, .02) 75%); color: var(--c); }
+  .aud-ico .ico { width: 24px; height: 24px; }
+  .aud-parents { --c: var(--amber-2); --c-glow: rgba(242, 193, 90, .28); --c-line: rgba(242, 193, 90, .4); }
+  .aud-students { --c: var(--sky); --c-glow: rgba(124, 196, 255, .26); --c-line: rgba(124, 196, 255, .4); }
+  .aud-card h3 { margin: 0; font-size: 1.65rem; font-weight: 600; line-height: 1.2; }
+  .aud-card .ticks { margin: 1.3rem 0 1.5rem; }
+  .aud-link { margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; font-weight: 650; color: var(--text); text-decoration: underline; text-decoration-color: rgba(242, 193, 90, .7); text-decoration-thickness: 1.5px; text-underline-offset: 6px; }
+  .aud-link::after { content: "\2192"; content: "\2192" / ""; color: var(--amber); transition: transform .25s var(--ease); }
+  .aud-link:hover::after { transform: translateX(3px); }
+
+  /* ---------- Ticks ---------- */
+  .ticks { margin: 1.1rem 0 0; padding: 0; list-style: none; display: grid; gap: .65rem; }
+  .ticks li { position: relative; padding-left: 1.8rem; color: var(--text); }
+  .ticks li::before { content: ""; position: absolute; left: .15rem; top: .45em; width: .8rem; height: .42rem; border-left: 2px solid var(--amber); border-bottom: 2px solid var(--amber); transform: rotate(-45deg); }
+
+  /* ---------- Subject cards ---------- */
+  .cards { display: grid; gap: 1.5rem; }
+  @media (min-width: 720px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .card { display: flex; flex-direction: column; overflow: hidden; border-radius: var(--radius); border: 1px solid var(--line); background: linear-gradient(180deg, rgba(255, 255, 255, .05), rgba(255, 255, 255, .02)); transition: transform .35s var(--ease), border-color .35s, box-shadow .35s; }
+  .card:hover { transform: translateY(-4px); border-color: rgba(255, 255, 255, .22); box-shadow: 0 30px 60px -30px rgba(80, 96, 255, .45); }
+  .visual { position: relative; height: 188px; overflow: hidden; border-bottom: 1px solid var(--line); background: radial-gradient(90% 130% at 0% 0%, var(--g1), transparent 60%), radial-gradient(90% 130% at 100% 100%, var(--g2), transparent 62%), #0C1330; }
+  .visual::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(255, 255, 255, .05) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .05) 1px, transparent 1px); background-size: 28px 28px; background-position: center; -webkit-mask-image: radial-gradient(ellipse 60% 75% at 50% 50%, #000 15%, transparent 75%); mask-image: radial-gradient(ellipse 60% 75% at 50% 50%, #000 15%, transparent 75%); }
+  .vstage { position: absolute; top: 0; bottom: 0; left: 50%; width: min(100%, 380px); translate: -50% 0; }
+  .vstage > svg:not(.atom) { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; }
+  .v-es { --g1: rgba(242, 193, 90, .2); --g2: rgba(109, 124, 255, .3); }
+  .v-it { --g1: rgba(124, 196, 255, .22); --g2: rgba(109, 124, 255, .32); }
+  .v-ma { --g1: rgba(174, 184, 255, .24); --g2: rgba(159, 227, 196, .14); }
+  .v-ad { --g1: rgba(159, 227, 196, .16); --g2: rgba(109, 124, 255, .3); }
+  .bub, .mchip { position: absolute; padding: .55rem 1rem; border-radius: 16px; font: 600 1rem/1.2 var(--sans); white-space: nowrap; color: var(--text); background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .2); box-shadow: 0 16px 30px -16px rgba(0, 0, 0, .8), inset 0 1px 0 rgba(255, 255, 255, .1); }
+  .bub.b1 { left: 9%; top: 18%; font-family: var(--serif); font-style: italic; font-size: 1.2rem; border-bottom-left-radius: 4px; }
+  .bub.b2 { right: 8%; bottom: 20%; background: var(--amber); color: var(--amber-ink); border-color: transparent; border-bottom-right-radius: 4px; box-shadow: 0 14px 34px -14px rgba(242, 193, 90, .7); }
+  .typing { position: absolute; left: 9%; bottom: 19%; display: flex; gap: 5px; padding: .7rem .85rem; border-radius: 14px 14px 14px 4px; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .14); }
+  .typing i { width: 6px; height: 6px; border-radius: 50%; background: rgba(255, 255, 255, .6); }
+  .win { position: absolute; left: 50%; top: 52%; translate: -50% -50%; width: min(80%, 290px); overflow: hidden; border-radius: 14px; background: rgba(8, 12, 28, .82); border: 1px solid rgba(255, 255, 255, .16); box-shadow: 0 24px 50px -20px rgba(0, 0, 0, .85), 0 0 50px -14px rgba(124, 196, 255, .35); }
+  .win-bar { display: flex; gap: 6px; padding: .6rem .8rem .3rem; }
+  .win-bar i { width: 9px; height: 9px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .38); }
+  .win-bar i:first-child { background: var(--amber); border-color: var(--amber); }
+  .win pre { margin: 0; padding: .35rem 1rem .95rem; font: .9375rem/1.6 var(--mono); color: #E6EBF8; overflow: hidden; }
+  .win .k { color: var(--amber-2); } .win .s { color: var(--mint); }
+  .badge-py { position: absolute; top: 9%; right: 5%; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; font: 700 .9375rem/1 var(--mono); color: var(--amber-2); background: rgba(255, 255, 255, .06); border: 1px solid rgba(242, 193, 90, .45); box-shadow: 0 0 24px -6px rgba(242, 193, 90, .5); }
+  .mchip { font-family: var(--serif); font-size: 1.15rem; font-weight: 500; }
+  .mchip i { font-style: italic; }
+  .mchip.m1 { left: 7%; top: 19%; }
+  .mchip.m2 { left: 13%; bottom: 19%; background: var(--amber); color: var(--amber-ink); border-color: transparent; box-shadow: 0 14px 34px -14px rgba(242, 193, 90, .7); }
+  .atom { position: absolute; right: 7%; top: 50%; width: 128px; height: 128px; margin-top: -64px; overflow: visible; }
+  .atom ellipse { fill: none; stroke: rgba(174, 184, 255, .55); stroke-width: 1.2; }
+  .atom .nuc { fill: var(--amber); filter: drop-shadow(0 0 6px rgba(242, 193, 90, .9)); }
+  .atom .el { fill: #DDE2FF; }
+  .card-body { padding: 1.6rem 1.6rem 1.85rem; }
+  .tag { display: inline-flex; align-items: center; gap: .55rem; margin-bottom: 1rem; padding: .45rem .85rem; border-radius: 999px; border: 1px solid var(--line-2); background: rgba(255, 255, 255, .04); font: 700 .875rem/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--text); }
+  .tag::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--dot); box-shadow: 0 0 10px var(--dot); }
+  .tag.es { --dot: var(--amber); } .tag.it { --dot: var(--sky); } .tag.ma { --dot: var(--peri); } .tag.ad { --dot: var(--mint); }
+  .card h3 { margin: 0 0 .5rem; font-size: 1.6rem; font-weight: 600; line-height: 1.2; }
+  .card p { margin: 0; color: var(--text-2); }
+
+  /* ---------- Steps ---------- */
+  .steps { display: grid; gap: 1.25rem; list-style: none; padding: 0; margin: 0; }
+  @media (min-width: 640px) { .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 1020px) { .steps { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  .steps li { position: relative; padding: 1.6rem 1.5rem 1.75rem; border-radius: var(--radius); border: 1px solid var(--line); background: linear-gradient(180deg, rgba(255, 255, 255, .05), rgba(255, 255, 255, .02)); transition: transform .35s var(--ease), border-color .35s; }
+  .steps li:hover { transform: translateY(-3px); border-color: rgba(255, 255, 255, .22); }
+  .step-num { position: absolute; top: 1.15rem; right: 1.35rem; font: italic 400 2.4rem/1 var(--serif); color: #8D97B3; }
+  .step-icon { display: grid; place-items: center; width: 52px; height: 52px; margin-bottom: 1.25rem; border-radius: 16px; border: 1px solid var(--line-2); background: radial-gradient(circle at 30% 20%, var(--c-glow), rgba(255, 255, 255, .03) 72%); box-shadow: 0 0 28px -8px var(--c-glow); }
+  .step-icon svg { width: 24px; height: 24px; fill: none; stroke: var(--c); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+  .si1 { --c: var(--amber-2); --c-glow: rgba(242, 193, 90, .32); }
+  .si2 { --c: var(--sky); --c-glow: rgba(124, 196, 255, .3); }
+  .si3 { --c: var(--peri); --c-glow: rgba(140, 150, 255, .34); }
+  .si4 { --c: var(--mint); --c-glow: rgba(120, 220, 180, .26); }
+  .steps h3 { margin: 0 0 .4rem; font-size: 1.35rem; font-weight: 600; line-height: 1.25; }
+  .steps p { margin: 0; color: var(--text-2); }
+
+  /* ---------- About ---------- */
+  .about { display: grid; gap: 3rem; align-items: center; }
+  @media (min-width: 860px) { .about { grid-template-columns: auto minmax(0, 1fr); gap: clamp(3rem, 6vw, 5rem); } }
+  .portrait { position: relative; isolation: isolate; width: clamp(240px, 25vw, 300px); justify-self: center; margin: 14px; }
+  .portrait::before { content: ""; position: absolute; inset: -14px; border-radius: 999px 999px 40px 40px; border: 1px solid rgba(255, 255, 255, .14); -webkit-mask-image: linear-gradient(#000 55%, transparent 92%); mask-image: linear-gradient(#000 55%, transparent 92%); }
+  .portrait::after { content: ""; position: absolute; inset: -18% -25%; z-index: -1; background: radial-gradient(closest-side, rgba(99, 115, 255, .3), rgba(99, 115, 255, 0)); }
+  .portrait-dot { position: absolute; top: 9%; right: 3%; z-index: 2; width: 10px; height: 10px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 16px 3px rgba(242, 193, 90, .55); }
+  .ph-arch { aspect-ratio: 4 / 5; border-radius: 999px 999px 26px 26px; -webkit-mask-image: linear-gradient(#000 74%, transparent 100%); mask-image: linear-gradient(#000 74%, transparent 100%); }
+  .ph-arch .ph-img { object-position: 50% 30%; }
+  .ph-arch .ph-initials { font-size: 4.5rem; }
+  .about-copy h2 { margin-bottom: 1.1rem; }
+  .about-copy p { color: var(--text-2); margin: 0 0 1.1rem; max-width: 38em; }
+  .langs { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.6rem; }
+  .lang { display: inline-flex; align-items: center; gap: .55rem; padding: .5rem 1.05rem; border-radius: 999px; border: 1px solid var(--line-2); background: rgba(255, 255, 255, .05); font-weight: 650; color: var(--text); }
+  .lang::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--dot); box-shadow: 0 0 10px var(--dot); }
+  .lang.l1 { --dot: var(--sky); } .lang.l2 { --dot: var(--amber); } .lang.l3 { --dot: var(--mint); }
+  .facts { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: 1rem 0 0; }
+  .facts li { padding: .4rem .95rem; border-radius: 999px; border: 1px solid var(--line); font-size: .9375rem; color: var(--text-2); }
+
+  /* ---------- Highlights & callouts ---------- */
+  .hl { display: inline-block; padding: .05em .6em; border-radius: 999px; background: var(--amber); color: var(--amber-ink); font-weight: 700; }
+  .callout { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1rem 1.1rem; align-items: start; padding: 1.4rem 1.5rem; border-radius: 22px; border: 1px solid rgba(242, 193, 90, .42); background: linear-gradient(180deg, rgba(242, 193, 90, .08), rgba(242, 193, 90, .03)); }
+  .callout-ico { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 14px; color: var(--amber); background: rgba(242, 193, 90, .12); border: 1px solid rgba(242, 193, 90, .4); }
+  .callout-ico .ico { width: 22px; height: 22px; }
+  .callout h3 { margin: .3rem 0 .2rem; font-size: 1.45rem; font-weight: 600; line-height: 1.25; }
+  .callout .ticks { margin-top: .9rem; gap: .7rem 2rem; }
+  @media (min-width: 860px) { .callout-parents .ticks { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .callout-parents { margin-top: 1.5rem; padding: clamp(1.4rem, 3vw, 2rem); }
+  .callout-parents .callout-body { display: contents; }
+  .callout-parents h3 { align-self: center; margin: 0; }
+  .callout-parents .ticks { grid-column: 1 / -1; margin-top: .4rem; }
+  .callout-sm { align-items: center; padding: .9rem 1.1rem; margin-top: 1.4rem; border-radius: 18px; }
+  .callout-sm .callout-ico { width: 40px; height: 40px; border-radius: 12px; }
+  .callout-sm p { margin: 0; font-weight: 650; color: var(--text); line-height: 1.4; }
+
+  /* ---------- Pricing ---------- */
+  .price-card { position: relative; overflow: hidden; isolation: isolate; display: grid; gap: 2rem; padding: clamp(1.6rem, 4.5vw, 3rem); border-radius: 30px; border: 1px solid transparent; background: linear-gradient(var(--raised), var(--raised)) padding-box, linear-gradient(140deg, rgba(242, 193, 90, .6), rgba(255, 255, 255, .1) 42%, rgba(109, 124, 255, .55)) border-box; }
+  .price-card::before { content: ""; position: absolute; z-index: -1; width: 420px; height: 420px; right: -160px; top: -200px; border-radius: 50%; background: radial-gradient(closest-side, rgba(242, 193, 90, .16), rgba(242, 193, 90, 0)); }
+  .price-card::after { content: ""; position: absolute; z-index: -1; width: 460px; height: 460px; left: -200px; bottom: -260px; border-radius: 50%; background: radial-gradient(closest-side, rgba(109, 124, 255, .25), rgba(109, 124, 255, 0)); }
+  @media (min-width: 860px) { .price-card { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); align-items: center; gap: 3.5rem; } }
+  .price { margin: 0; font: 400 clamp(3.75rem, 9vw, 5.75rem)/1 var(--serif); letter-spacing: -.02em; color: var(--text); }
+  .price small { font: 600 1.125rem/1 var(--sans); letter-spacing: 0; color: var(--text-2); }
+  .price-card .sub { margin: .7rem 0 1.5rem; color: var(--text-2); font-size: 1.125rem; }
+  .price-card .ticks { margin: 0; gap: 0; }
+  .price-card .ticks li { padding-block: .85rem; border-bottom: 1px solid var(--line); }
+  .price-card .ticks li:last-child { border-bottom: 0; }
+  .price-card .ticks li::before { top: calc(.85rem + .45em); }
+  @media (min-width: 860px) { .price-card .ticks { padding-left: 3rem; border-left: 1px solid var(--line); } }
+  @media (max-width: 479.98px) { .price-card .btn { width: 100%; padding-inline: 1rem; font-size: 1rem; } }
+
+  /* ---------- FAQ ---------- */
+  .faq { display: grid; gap: .75rem; max-width: 52rem; }
+  details { border-radius: 20px; border: 1px solid var(--line); background: rgba(255, 255, 255, .03); transition: border-color .25s, background-color .25s; }
+  details:hover { border-color: rgba(255, 255, 255, .2); }
+  details[open] { border-color: rgba(255, 255, 255, .24); background: rgba(255, 255, 255, .055); }
+  summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 60px; padding: 1.05rem 1.35rem; cursor: pointer; list-style: none; font-weight: 650; font-size: 1.0625rem; color: var(--text); border-radius: 20px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: ""; flex: none; width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--line-2); background: linear-gradient(var(--amber), var(--amber)) center / 12px 2px no-repeat, linear-gradient(var(--amber), var(--amber)) center / 2px 12px no-repeat; transition: transform .3s var(--ease), background-size .3s; }
+  details[open] summary::after { transform: rotate(180deg); background-size: 12px 2px, 2px 0; }
+  .q-tag { display: inline-block; margin-right: .6rem; padding: .2rem .6rem; border-radius: 999px; vertical-align: .1em; font: 700 .875rem/1.2 var(--sans); letter-spacing: .04em; }
+  .q-parents { color: var(--amber-2); border: 1px solid rgba(242, 193, 90, .5); background: rgba(242, 193, 90, .08); }
+  .q-students { color: var(--sky); border: 1px solid rgba(124, 196, 255, .5); background: rgba(124, 196, 255, .08); }
+  details p { margin: 0; padding: 0 1.35rem 1.35rem; color: var(--text-2); max-width: 44em; }
+  @media (prefers-reduced-motion: no-preference) { details[open] p { animation: fadeIn .45s var(--ease); } }
+
+  /* ---------- Contact ---------- */
+  .contact { position: relative; overflow: hidden; isolation: isolate; text-align: center; padding: clamp(2.5rem, 6vw, 4.5rem) clamp(1.25rem, 4vw, 3rem); border-radius: 32px; border: 1px solid transparent; background: linear-gradient(#0F1730, #0F1730) padding-box, linear-gradient(160deg, rgba(174, 184, 255, .5), rgba(255, 255, 255, .08) 45%, rgba(242, 193, 90, .45)) border-box; }
+  .contact::before { content: ""; position: absolute; z-index: -1; width: 640px; height: 640px; left: 50%; top: -340px; margin-left: -320px; border-radius: 50%; background: radial-gradient(closest-side, rgba(99, 115, 255, .32), rgba(99, 115, 255, 0)); }
+  .contact::after { content: ""; position: absolute; z-index: -1; width: 360px; height: 360px; right: -140px; bottom: -200px; border-radius: 50%; background: radial-gradient(closest-side, rgba(242, 193, 90, .14), rgba(242, 193, 90, 0)); }
+  .contact .kicker { justify-content: center; }
+  .contact .kicker::after { content: ""; width: 1.75rem; height: 1px; background: var(--amber); }
+  .contact p { color: var(--text-2); max-width: 32em; margin: 0 auto 2rem; font-size: 1.125rem; }
+  .contact-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }
+  .contact-links .btn { min-height: 60px; min-width: 250px; padding: .9rem 1.8rem; font-size: 1.125rem; }
+  @media (max-width: 560px) { .contact-links .btn { width: 100%; min-width: 0; } }
+  .reassure { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1.4rem; list-style: none; padding: 0; margin: 1.75rem 0 0; color: var(--text-2); font-size: .9375rem; font-weight: 600; }
+  .reassure li { position: relative; padding-left: 1.4rem; }
+  .reassure li::before { content: ""; position: absolute; left: .1rem; top: .45em; width: .7rem; height: .36rem; border-left: 2px solid var(--amber); border-bottom: 2px solid var(--amber); transform: rotate(-45deg); }
+
+  footer { padding: 2.25rem 0 2.75rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9375rem; text-align: center; }
+
+  /* ---------- Mobile action bar ---------- */
+  .mbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; padding: .65rem 1rem calc(.65rem + env(safe-area-inset-bottom, 0px)); background: rgba(10, 15, 31, .95); border-top: 1px solid var(--line-2); transition: transform .35s var(--ease), visibility .35s; }
+  .mbar .btn { width: 100%; }
+  .js .mbar:not(.is-shown) { transform: translateY(110%); visibility: hidden; }
+  @media (max-width: 719.98px) { body { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); } }
+  @media (min-width: 720px) { .mbar { display: none; } }
+
+  /* ---------- Motion ---------- */
+  @media (prefers-reduced-motion: no-preference) {
+    .aurora .a1 { animation: drift1 26s ease-in-out infinite alternate; }
+    .aurora .a2 { animation: drift2 34s ease-in-out infinite alternate; }
+    .aurora .a3 { animation: drift3 40s ease-in-out infinite alternate; }
+    .orbit { animation: spin 48s linear infinite; }
+    .pulse { animation: pulse 2.4s ease-out infinite; }
+    .say-1 { animation: floaty 7s ease-in-out infinite; }
+    .say-2 { animation: floaty 8s ease-in-out -3s infinite; }
+    .badge9 { animation: floaty 9s ease-in-out -5s infinite; }
+    .speaking i { animation: eq 1.1s ease-in-out infinite alternate; }
+    .speaking i:nth-child(2) { animation-delay: -.35s; } .speaking i:nth-child(3) { animation-delay: -.7s; } .speaking i:nth-child(4) { animation-delay: -.2s; }
+    .ln .cur { animation: blink 1.1s steps(1) infinite; }
+    .typing i { animation: dot 1.4s ease-in-out infinite; }
+    .typing i:nth-child(2) { animation-delay: .2s; } .typing i:nth-child(3) { animation-delay: .4s; }
+    .atom { animation: spin 40s linear infinite; }
+    .art { animation: rise 1.1s var(--ease) .15s both; }
+    .reveal { opacity: 0; translate: 0 18px; transition: opacity .8s var(--ease), translate .8s var(--ease); }
+    .reveal.is-in { opacity: 1; translate: none; }
+  }
+  @keyframes drift1 { to { transform: translate3d(-10vmax, 8vmax, 0) scale(1.12); } }
+  @keyframes drift2 { to { transform: translate3d(12vmax, -4vmax, 0) scale(.92); } }
+  @keyframes drift3 { to { transform: translate3d(-8vmax, -10vmax, 0) scale(1.1); } }
+  @keyframes spin { to { rotate: 360deg; } }
+  @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(242, 193, 90, .55); } 100% { box-shadow: 0 0 0 10px rgba(242, 193, 90, 0); } }
+  @keyframes floaty { 50% { translate: 0 -6px; } }
+  @keyframes eq { from { height: 22%; } to { height: 100%; } }
+  @keyframes blink { 50% { opacity: 0; } }
+  @keyframes dot { 0%, 60%, 100% { opacity: .35; transform: translateY(0); } 30% { opacity: 1; transform: translateY(-3px); } }
+  @keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .btn:hover, .card:hover, .steps li:hover { transform: none; }
+  }
+  @media print {
+    .site-header, .mbar, .aurora { display: none; }
+    .reveal { opacity: 1 !important; translate: none !important; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="setup" id="setup" hidden>
+  <strong>Setup needed:</strong> open <code>index.html</code>, scroll to the CONFIG block at the bottom and add a booking link, WhatsApp number or email. This banner disappears once you do.
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="container nav">
+    <a class="brand" href="#top" aria-label="Shakil, online tutor. Back to top"><span class="brand-mark" aria-hidden="true">S</span>Shakil</a>
+    <nav class="dnav" aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="#subjects">Subjects</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-primary btn-sm" href="#contact" data-cta>Free trial lesson</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menu"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span></button>
+    </div>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Main">
+    <ul>
+      <li><a href="#subjects">Subjects</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="top">
+    <div class="aurora" aria-hidden="true"><span class="a1"></span><span class="a2"></span><span class="a3"></span></div>
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><i class="pulse" aria-hidden="true"></i>Online tutor · <span data-cfg="area">London</span></span>
+          <h1>Spanish, IT, Maths &amp; Science lessons that <em>finally click.</em></h1>
+          <p class="lead">Friendly 1-to-1 online tutoring in Spanish, IT, Maths, Physics and Biology for KS3, GCSE, BTEC and complete beginners, for parents and students.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-arrow" href="#contact" data-cta>Book a free 20-minute trial</a>
+            <a class="btn btn-ghost" href="#subjects">See what I teach</a>
+          </div>
+          <ul class="chips" aria-label="Qualifications">
+            <li>GCSE Spanish: Grade 9</li>
+            <li>BTEC L3 IT: Merit/Merit</li>
+            <li>English · Spanish · Bengali</li>
+          </ul>
+        </div>
+
+        <div class="art" aria-hidden="true">
+          <div class="stage">
+            <span class="art-glow"></span>
+            <span class="orbit"><i></i></span>
+            <div class="call">
+              <div class="call-bar"><i></i><i></i><i></i><span class="call-title"></span><span class="call-live"><i></i><b></b></span></div>
+              <div class="call-body">
+                <div class="tile">
+                  <div class="ph">
+                    <span class="ph-initials">SA</span>
+                    <img class="ph-img" src="photo.webp" alt="" width="1100" height="1429" decoding="async" onerror="this.style.display='none'">
+                    <span class="ph-tone"></span>
+                  </div>
+                  <span class="speaking"><i></i><i></i><i></i><i></i></span>
+                </div>
+                <div class="tile tile-code">
+                  <span class="ln"><i class="t-a" style="width:22%"></i><i class="t-s" style="width:44%"></i></span>
+                  <span class="ln in"><i class="t-p" style="width:38%"></i><i class="t-w" style="width:22%"></i></span>
+                  <span class="ln in"><i class="t-m" style="width:30%"></i><i class="t-a" style="width:28%"></i></span>
+                  <span class="ln"><i class="t-s" style="width:52%"></i></span>
+                  <span class="ln in"><i class="t-p" style="width:26%"></i><i class="t-w" style="width:34%"></i></span>
+                  <span class="ln"><i class="t-a" style="width:26%"></i><i class="cur"></i></span>
+                </div>
+              </div>
+              <div class="call-ctrl">
+                <span><svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg></span>
+                <span><svg viewBox="0 0 24 24"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></span>
+                <span class="end"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+              </div>
+            </div>
+            <span class="say say-1">¿Cómo estás?</span>
+            <span class="say say-2"><span class="tk-f">print</span>(<span class="tk-s">"¡Hola!"</span>)</span>
+            <span class="badge9"><b>9</b><span>GCSE Spanish</span></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats" role="list">
+        <div class="stat s1" role="listitem"><b>Grade 9</b><span>GCSE Spanish</span></div>
+        <div class="stat s2" role="listitem"><b>Distinction</b><span>BTEC Programming unit</span></div>
+        <div class="stat s3" role="listitem"><b>3 languages</b><span>English, Spanish and Bengali</span></div>
+        <div class="stat s4" role="listitem"><b>Free</b><span>20-minute trial lesson</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== At a glance ===== -->
+  <section class="glance" aria-labelledby="glance-h">
+    <div class="container">
+      <div class="glance-panel">
+        <h2 class="glance-h" id="glance-h">At a glance</h2>
+        <ul class="glance-list">
+          <li class="g g-hi">
+            <span class="g-ico" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M20 12v10H4V12"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg></span>
+            <span class="g-txt"><b>Free</b> <span class="g-sub">20-minute trial</span></span>
+          </li>
+          <li class="g g-hi">
+            <span class="g-ico" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"/><path d="M7 7h.01"/></svg></span>
+            <span class="g-txt"><b data-cfg="price">£18</b> <span class="g-sub">per hour</span></span>
+          </li>
+          <li class="g">
+            <span class="g-ico" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></span>
+            <span class="g-txt"><b>1-to-1 online</b> <span class="g-sub">(Zoom or Google Meet)</span></span>
+          </li>
+          <li class="g">
+            <span class="g-ico" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15l2 2 4-4"/></svg></span>
+            <span class="g-txt"><b>No contracts<span class="sr">,</span></b> <span class="g-sub">24 hours' notice</span></span>
+          </li>
+          <li class="g">
+            <span class="g-ico" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+            <span class="g-txt"><b data-cfg="availability">Flexible hours, evenings &amp; weekends</b></span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Who it's for ===== -->
+  <section id="who" class="who">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Who it's for</span>
+        <h2>Parents <em>and</em> students</h2>
+      </div>
+      <div class="aud">
+        <article class="aud-card aud-parents">
+          <div class="aud-top">
+            <span class="aud-ico" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9"/><path d="M16 3.1a4 4 0 0 1 0 7.8"/></svg></span>
+            <h3>For parents</h3>
+          </div>
+          <ul class="ticks">
+            <li>A parent or guardian books and pays for under-18s.</li>
+            <li>A short progress note each month.</li>
+            <li>No contract, and 24 hours' notice to cancel.</li>
+          </ul>
+          <a class="aud-link" href="#parents">Information for parents</a>
+        </article>
+        <article class="aud-card aud-students">
+          <div class="aud-top">
+            <span class="aud-ico" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg></span>
+            <h3>For students</h3>
+          </div>
+          <ul class="ticks">
+            <li>A free 20-minute trial to see if it clicks.</li>
+            <li>Speaking-first Spanish, with Python and BTEC IT explained step by step.</li>
+            <li>Maths, Physics and Biology explained step by step.</li>
+            <li>I teach you to do it yourself. I never write your assignments.</li>
+          </ul>
+          <a class="aud-link" href="#subjects">See what I teach</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Subjects ===== -->
+  <section id="subjects" class="band">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">What I teach</span>
+        <h2>Pick one, or <em>mix them</em></h2>
+        <p>Every lesson is 1-to-1 and built around what you or your child actually need.</p>
+      </div>
+      <div class="cards">
+
+        <article class="card">
+          <div class="visual v-es" aria-hidden="true">
+            <div class="vstage">
+              <svg viewBox="0 0 380 188" focusable="false">
+                <g stroke="rgba(255,255,255,.07)"><circle cx="190" cy="94" r="46"/><circle cx="190" cy="94" r="78"/><circle cx="190" cy="94" r="112"/></g>
+                <path d="M118 74 C170 40 236 60 262 112" stroke="rgba(242,193,90,.5)" stroke-width="1.5" stroke-dasharray="1 7" stroke-linecap="round"/>
+                <path transform="translate(318 44)" d="M0 -11 C1.2 -4 4 -1.2 11 0 C4 1.2 1.2 4 0 11 C-1.2 4 -4 1.2 -11 0 C-4 -1.2 -1.2 -4 0 -11 Z" stroke="#F2C15A" stroke-width="1.3"/>
+                <path transform="translate(190 164)" d="M0 -8 C1 -3 3 -1 8 0 C3 1 1 3 0 8 C-1 3 -3 1 -8 0 C-3 -1 -1 -3 0 -8 Z" stroke="rgba(174,184,255,.8)" stroke-width="1.2"/>
+                <circle cx="300" cy="150" r="2.5" fill="rgba(255,255,255,.5)"/><circle cx="70" cy="36" r="2" fill="rgba(255,255,255,.4)"/>
+              </svg>
+              <span class="bub b1">¡Hola!</span>
+              <span class="bub b2">Buenos días</span>
+              <span class="typing"><i></i><i></i><i></i></span>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="tag es">Grade 9</span>
+            <h3>Spanish: KS3 &amp; GCSE</h3>
+            <p>Speaking first, because that's where many students feel least confident.</p>
+            <ul class="ticks">
+              <li>Speaking practice in every lesson</li>
+              <li>Skills for your exam board (AQA, Edexcel or Eduqas)</li>
+              <li>Grammar explained in plain English</li>
+              <li>Adult beginners welcome</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="visual v-it" aria-hidden="true">
+            <div class="vstage">
+              <svg viewBox="0 0 380 188" focusable="false">
+                <g stroke="rgba(255,255,255,.07)"><path d="M0 150 H380"/><path d="M0 40 H380"/></g>
+                <path transform="translate(40 140)" d="M0 -9 C1 -3 3 -1 9 0 C3 1 1 3 0 9 C-1 3 -3 1 -9 0 C-3 -1 -1 -3 0 -9 Z" stroke="#F2C15A" stroke-width="1.3"/>
+                <circle cx="44" cy="44" r="2.5" fill="rgba(255,255,255,.45)"/>
+              </svg>
+              <div class="win">
+                <div class="win-bar"><i></i><i></i><i></i></div>
+<pre><span class="k">for</span> i <span class="k">in</span> range(3):
+    print(<span class="s">"¡Hola!"</span>)</pre>
+              </div>
+              <span class="badge-py">Py</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="tag it">Python &amp; BTEC</span>
+            <h3>Computing &amp; IT</h3>
+            <p>Clear, beginner-friendly help from someone who has just done the course.</p>
+            <ul class="ticks">
+              <li>Python for beginners and small projects</li>
+              <li>KS3 computing and GCSE Computer Science support</li>
+              <li>BTEC IT: understand, plan and revise your units</li>
+              <li>I teach you to do it yourself. I never write assignments.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="visual v-ma" aria-hidden="true">
+            <div class="vstage">
+              <svg viewBox="0 0 380 188" focusable="false">
+                <g stroke="rgba(255,255,255,.08)"><path d="M30 160 H200"/><path d="M40 170 V30"/></g>
+                <path d="M40 150 C80 140 110 96 150 80 S200 50 214 44" stroke="rgba(155,211,255,.55)" stroke-width="1.5" stroke-dasharray="2 6" stroke-linecap="round"/>
+                <circle cx="214" cy="44" r="3" fill="rgba(155,211,255,.8)"/>
+              </svg>
+              <span class="mchip m1">2<i>x</i> + 3 = 11</span>
+              <span class="mchip m2"><i>F</i> = <i>m</i> × <i>a</i></span>
+              <svg class="atom" viewBox="0 0 128 128" focusable="false">
+                <ellipse cx="64" cy="64" rx="56" ry="20"/>
+                <ellipse cx="64" cy="64" rx="56" ry="20" transform="rotate(60 64 64)"/>
+                <ellipse cx="64" cy="64" rx="56" ry="20" transform="rotate(120 64 64)"/>
+                <circle class="nuc" cx="64" cy="64" r="7"/>
+                <circle class="el" cx="120" cy="64" r="3.5"/>
+                <circle class="el" cx="36" cy="15.5" r="3.5"/>
+                <circle class="el" cx="36" cy="112.5" r="3.5"/>
+              </svg>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="tag ma">KS3 &amp; GCSE</span>
+            <h3>Maths, Physics &amp; Biology</h3>
+            <p>Patient, step-by-step help that builds confidence and exam technique.</p>
+            <ul class="ticks">
+              <li>KS3 and GCSE Maths: number, algebra, geometry and statistics</li>
+              <li>Physics and Biology: key topics explained simply, with worked examples</li>
+              <li>Exam technique: showing your working and tackling longer questions</li>
+              <li>Every question welcome, however small</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="visual v-ad" aria-hidden="true">
+            <div class="vstage">
+              <svg viewBox="0 0 380 188" focusable="false" stroke-linecap="round" stroke-linejoin="round">
+                <!-- laptop -->
+                <rect x="86" y="34" width="156" height="100" rx="10" fill="rgba(255,255,255,.04)" stroke="rgba(214,222,255,.6)" stroke-width="1.5"/>
+                <path d="M66 140 H262 L250 156 H78 Z" fill="rgba(255,255,255,.04)" stroke="rgba(214,222,255,.6)" stroke-width="1.5"/>
+                <path d="M104 54 H150" stroke="rgba(242,193,90,.85)" stroke-width="5"/>
+                <path d="M104 68 H136" stroke="rgba(174,184,255,.6)" stroke-width="5"/>
+                <path d="M104 82 H128" stroke="rgba(255,255,255,.22)" stroke-width="5"/>
+                <circle cx="196" cy="94" r="22" fill="rgba(242,193,90,.1)" stroke="#F2C15A" stroke-width="1.8" style="filter: drop-shadow(0 0 8px rgba(242,193,90,.6))"/>
+                <path d="M186 94 l7 7 l13 -14" stroke="#F5CF7A" stroke-width="2.6"/>
+                <!-- phone -->
+                <rect x="270" y="52" width="56" height="104" rx="12" fill="rgba(8,12,28,.6)" stroke="rgba(214,222,255,.6)" stroke-width="1.5"/>
+                <path d="M290 60 H306" stroke="rgba(214,222,255,.5)" stroke-width="1.5"/>
+                <path d="M282 78 H314" stroke="rgba(242,193,90,.8)" stroke-width="5"/>
+                <path d="M282 92 H304" stroke="rgba(174,184,255,.6)" stroke-width="5"/>
+                <path d="M282 106 H314" stroke="rgba(155,211,255,.55)" stroke-width="5"/>
+                <circle cx="298" cy="134" r="6" stroke="rgba(214,222,255,.6)" stroke-width="1.5"/>
+                <path transform="translate(272 30)" d="M0 -9 C1 -3 3 -1 9 0 C3 1 1 3 0 9 C-1 3 -3 1 -9 0 C-3 -1 -1 -3 0 -9 Z" stroke="#F2C15A" stroke-width="1.3" fill="none"/>
+                <circle cx="48" cy="60" r="2.5" fill="rgba(255,255,255,.4)"/>
+              </svg>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="tag ad">Adults &amp; families</span>
+            <h3>Everyday tech, no jargon</h3>
+            <p>Patient help for anyone who wants to feel more confident with technology.</p>
+            <ul class="ticks">
+              <li>Laptops, phones, Zoom and email</li>
+              <li>Spotting scams and keeping accounts safe</li>
+              <li>Microsoft 365 and Google basics</li>
+              <li>In English, Bengali or Spanish</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== How it works ===== -->
+  <section id="how">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">How it works</span>
+        <h2>Simple, with no contracts and <em>no pressure</em></h2>
+      </div>
+      <ol class="steps">
+        <li>
+          <span class="step-num" aria-hidden="true">1</span>
+          <span class="step-icon si1" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
+          <h3>Book a free trial</h3><p>20 minutes on Zoom or Google Meet. Tell me what you're working on.</p>
+        </li>
+        <li>
+          <span class="step-num" aria-hidden="true">2</span>
+          <span class="step-icon si2" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
+          <h3>We find the gaps</h3><p>We try real questions together so I can see where to focus.</p>
+        </li>
+        <li>
+          <span class="step-num" aria-hidden="true">3</span>
+          <span class="step-icon si3" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg></span>
+          <h3>Weekly lessons</h3><p>One hour, 1-to-1, with short practice between lessons.</p>
+        </li>
+        <li>
+          <span class="step-num" aria-hidden="true">4</span>
+          <span class="step-icon si4" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></span>
+          <h3>See the progress</h3><p>A short progress note for parents each month.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section id="about" class="band">
+    <div class="container about">
+      <div class="portrait">
+        <div class="ph ph-arch">
+          <span class="ph-initials" aria-hidden="true">SA</span>
+          <img class="ph-img" src="photo.webp" alt="Portrait of Shakil, smiling" width="1100" height="1429" loading="lazy" decoding="async" onerror="this.style.display='none'">
+          <span class="ph-tone" aria-hidden="true"></span>
+        </div>
+        <span class="portrait-dot" aria-hidden="true"></span>
+      </div>
+      <div class="about-copy">
+        <span class="kicker">About me</span>
+        <h2>Hi, I'm <em>Shakil</em></h2>
+        <p>I've just finished my <strong>BTEC Level 3 Diploma in IT</strong> at New City College (Merit/Merit, with a Distinction in Programming), and I got a <strong>Grade 9 in GCSE Spanish</strong>. I speak English, Spanish and Bengali fluently.</p>
+        <p>For Maths, Physics and Biology I focus on <strong>KS3 and GCSE support</strong>.</p>
+        <p>Since 2022 I've been helping people with real tech problems, from rebuilding computers to getting a piece of machinery working with no manual and then showing a relative how to use it. I like explaining things step by step, without making anyone feel behind.</p>
+        <p><strong>I'm new to tutoring,</strong> so your first lesson is free, and I'll check after each lesson that it's actually helping.</p>
+        <div class="langs" aria-label="Languages I teach in">
+          <span class="lang l1">English</span>
+          <span class="lang l2">Español</span>
+          <span class="lang l3">বাংলা</span>
+        </div>
+        <ul class="facts">
+          <li>Based in <span data-cfg="area">London</span></li>
+          <li>Online via Zoom or Google Meet</li>
+          <li data-cfg="availability">Flexible hours, evenings &amp; weekends</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Pricing ===== -->
+  <section id="pricing">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Pricing</span>
+        <h2>One clear price. The first lesson is <em>on me.</em></h2>
+      </div>
+      <div class="price-card">
+        <div>
+          <p class="price"><span data-cfg="price">£18</span><small> / hour</small></p>
+          <p class="sub">1-to-1 online lesson</p>
+          <a class="btn btn-amber btn-arrow" href="#contact" data-cta>Book a free 20-minute trial</a>
+          <div class="callout callout-sm">
+            <span class="callout-ico" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>
+            <p>24 hours' notice to cancel or rearrange</p>
+          </div>
+        </div>
+        <ul class="ticks">
+          <li><strong class="hl">Free 20-minute trial</strong> before you commit to anything</li>
+          <li>No contracts. Pay lesson by lesson, in advance.</li>
+          <li>Payment by bank transfer or payment link</li>
+          <li>Short progress notes for parents</li>
+        </ul>
+      </div>
+
+      <div class="callout callout-parents" id="parents">
+        <span class="callout-ico" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></span>
+        <div class="callout-body">
+          <h3>Information for parents</h3>
+          <ul class="ticks">
+            <li>A parent or guardian books and pays for students under 18.</li>
+            <li>For younger children, a parent stays nearby, at least for the first lesson.</li>
+            <li>Lessons run on Zoom or Google Meet, and communication goes through the parent.</li>
+            <li>Short progress notes for parents each month.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq" class="band">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>Questions parents and students <em>ask</em></h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary><span>Which exam boards and levels do you cover?</span></summary>
+          <p>For Spanish I'll check whether you're on AQA, Edexcel or Eduqas and work on the question types you'll actually face. For BTEC IT I follow your course units. For Maths, Physics and Biology I'll check your exam board and follow your specification. If I'm not the right fit for a topic, I'll say so honestly.</p>
+        </details>
+        <details>
+          <summary><span><span class="q-tag q-students">Students<span class="sr">:</span></span>Will you do my assignment or coursework?</span></summary>
+          <p>No. That would break exam board rules and could get you disqualified. I'll teach you how to do it yourself, check your understanding and help you revise.</p>
+        </details>
+        <details>
+          <summary><span><span class="q-tag q-parents">Parents<span class="sr">:</span></span>Is it safe for under-18s?</span></summary>
+          <p>A parent or guardian books and pays for students under 18, and for younger children a parent stays nearby, at least for the first lesson. Lessons run on Zoom or Google Meet, and communication goes through the parent.</p>
+        </details>
+        <details>
+          <summary><span>What do I need for the lessons?</span></summary>
+          <p>A laptop, tablet or computer with a camera, decent internet and headphones if possible. For Python lessons I'll help you set up everything we need in the first session.</p>
+        </details>
+        <details>
+          <summary><span>What if it isn't working for us?</span></summary>
+          <p>Tell me. I check in after each lesson, there's no contract, and you can stop any time with 24 hours' notice.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact">
+        <span class="kicker">Contact</span>
+        <h2>Ready to try a <em>free lesson?</em></h2>
+        <p>Send me a quick message with the subject and level, and we'll find a time that suits you.</p>
+        <div class="contact-links" id="contactLinks"></div>
+        <noscript><p>Please enable JavaScript to see the contact options.</p></noscript>
+        <ul class="reassure">
+          <li>Free 20-minute trial</li>
+          <li>No contracts</li>
+          <li>24 hours' notice to cancel</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">© <span id="year">2026</span> Shakil · Online Spanish, IT, Maths &amp; Science tutor · <span data-cfg="area">London</span></div>
+</footer>
+
+<div class="mbar" id="mbar">
+  <a class="btn btn-primary btn-arrow" href="#contact" data-cta>Book a free 20-minute trial</a>
+</div>
+
+<script>
+  // ===================== CONFIG: EDIT THESE =====================
+  const CONFIG = {
+    name: "Shakil",
+    area: "London",
+    price: "£18",                         // per hour
+    availability: "Flexible hours, evenings & weekends",  // change to your real availability
+    bookingLink: "",                      // e.g. a Calendly or Google Calendar booking page
+    whatsapp: "447863022301",                         // digits only, with country code, e.g. 447700900123
+    email: "shakil.ahmedsaf@gmail.com"                             // e.g. yourname@example.com
+  };
+  // Your photo is the file photo.webp next to this page (no setting needed).
+  // ==============================================================
+
+  (function () {
+    // Fill in text values
+    document.querySelectorAll("[data-cfg]").forEach(function (el) {
+      var v = CONFIG[el.dataset.cfg];
+      if (v) el.textContent = v;
+    });
+
+    // Small line icons for the contact buttons (decorative)
+    var ICONS = {
+      book: '<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>',
+      whatsapp: '<svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/></svg>',
+      email: '<svg viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>'
+    };
+
+    // Build contact links
+    var msg = "Hi " + CONFIG.name + ", I'd like to book a free trial lesson.";
+    var links = [];
+    if (CONFIG.bookingLink) links.push({ label: "Book a free trial", href: CONFIG.bookingLink, external: true, icon: "book" });
+    if (CONFIG.whatsapp) links.push({ label: "Message on WhatsApp", href: "https://wa.me/" + CONFIG.whatsapp.replace(/\D/g, "") + "?text=" + encodeURIComponent(msg), external: true, icon: "whatsapp" });
+    if (CONFIG.email) links.push({ label: "Email me", href: "mailto:" + CONFIG.email + "?subject=" + encodeURIComponent("Free trial lesson") + "&body=" + encodeURIComponent(msg), icon: "email" });
+
+    var box = document.getElementById("contactLinks");
+    links.forEach(function (l, i) {
+      var a = document.createElement("a");
+      a.className = "btn " + (i === 0 ? "btn-primary" : "btn-ghost");
+      a.href = l.href;
+      if (l.icon && ICONS[l.icon]) {
+        var ic = document.createElement("span");
+        ic.className = "btn-ico";
+        ic.setAttribute("aria-hidden", "true");
+        ic.innerHTML = ICONS[l.icon];
+        a.appendChild(ic);
+      }
+      a.appendChild(document.createTextNode(l.label));
+      if (l.external) { a.target = "_blank"; a.rel = "noopener"; }
+      box.appendChild(a);
+    });
+
+    // Point every main button at the first contact option
+    if (links.length) {
+      document.querySelectorAll("a[data-cta]").forEach(function (a) {
+        a.href = links[0].href;
+        if (links[0].external) { a.target = "_blank"; a.rel = "noopener"; }
+      });
+    } else {
+      document.getElementById("setup").hidden = false;
+    }
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  })();
+</script>
+<script>
+  // Page behaviour: mobile menu, current-section highlight, mobile action bar, fade-in on scroll.
+  (function () {
+    var hasIO = "IntersectionObserver" in window;
+
+    // Mobile menu (disclosure)
+    var btn = document.getElementById("menuBtn");
+    var panel = document.getElementById("mnav");
+    var header = document.getElementById("siteHeader");
+    function setMenu(open) {
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      panel.classList.toggle("open", open);
+    }
+    btn.addEventListener("click", function () { setMenu(btn.getAttribute("aria-expanded") !== "true"); });
+    panel.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && btn.getAttribute("aria-expanded") === "true") { setMenu(false); btn.focus(); }
+    });
+    document.addEventListener("click", function (e) {
+      if (btn.getAttribute("aria-expanded") === "true" && !header.contains(e.target)) setMenu(false);
+    });
+    if (window.matchMedia) {
+      var wide = window.matchMedia("(min-width: 960px)");
+      var onWide = function () { if (wide.matches) setMenu(false); };
+      if (wide.addEventListener) wide.addEventListener("change", onWide); else if (wide.addListener) wide.addListener(onWide);
+    }
+
+    if (!hasIO) { document.getElementById("mbar").classList.add("is-shown"); return; }
+
+    // Highlight the section in view (desktop nav and mobile menu)
+    var navLinks = document.querySelectorAll(".nav-links a, .mnav a");
+    function setCurrent(id) {
+      navLinks.forEach(function (a) {
+        if (a.getAttribute("href") === "#" + id) a.setAttribute("aria-current", "true");
+        else a.removeAttribute("aria-current");
+      });
+    }
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) setCurrent(e.target.id); });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    document.querySelectorAll("main > section").forEach(function (s) { spy.observe(s); });
+
+    // Mobile action bar: hidden while the hero buttons or the contact section are on screen
+    var bar = document.getElementById("mbar");
+    var heroCta = document.querySelector(".hero .cta-row");
+    var contact = document.getElementById("contact");
+    var foot = document.querySelector("footer");
+    var onScreen = new Map();
+    var barObs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { onScreen.set(e.target, e.isIntersecting); });
+      var hide = false;
+      onScreen.forEach(function (v) { if (v) hide = true; });
+      bar.classList.toggle("is-shown", !hide);
+    });
+    [heroCta, contact, foot].forEach(function (el) { if (el) barObs.observe(el); });
+
+    // Fade sections in as they scroll into view (only below-the-fold items; skipped for reduced motion)
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce) return;
+    var vh = window.innerHeight || 800;
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var el = e.target;
+        io.unobserve(el);
+        el.classList.add("is-in");
+        setTimeout(function () { el.classList.remove("reveal", "is-in"); el.style.transitionDelay = ""; }, 1400);
+      });
+    }, { rootMargin: "0px 0px -6% 0px", threshold: 0.06 });
+    document.querySelectorAll(".section-head, .glance-panel, .aud-card, .card, .steps > li, .portrait, .about-copy, .price-card, .callout-parents, .faq, .contact").forEach(function (el) {
+      if (el.getBoundingClientRect().top < vh * 0.95) return;
+      if (el.matches(".aud-card, .card, .steps > li")) {
+        var idx = Array.prototype.indexOf.call(el.parentNode.children, el);
+        el.style.transitionDelay = (idx % 4) * 90 + "ms";
+      }
+      el.classList.add("reveal");
+      io.observe(el);
+    });
+  })();
+</script>
+</body>
+</html>
